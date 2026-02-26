@@ -1,8 +1,11 @@
-**# 📉 Telco Customer Churn Prediction**
+ 📉 Telco Customer Churn Prediction
 
-**### End-to-End Machine Learning + Explainable AI (SHAP) + Streamlit App**
+ End-to-End Machine Learning + Explainable AI (SHAP) + Streamlit App**
+<img width="1920" height="1020" alt="Screenshot 2026-02-26 125657" src="https://github.com/user-attachments/assets/86edb502-498a-4e69-854c-39ac52df5bb7" />
 
 
+<img width="1920" height="1020" alt="Screenshot 2026-02-26 125805" src="https://github.com/user-attachments/assets/10d9613a-054f-46d3-a94b-4dcc008ee066" />
+<img width="1920" height="1032" alt="Screenshot 2026-02-25 230732" src="https://github.com/user-attachments/assets/91a4c736-71ed-4730-a3b1-0fb68d4f818d" />
 
 **## 🎯 Project Overview**
 
@@ -85,4 +88,5 @@
 **cd app**
 
 **python -m streamlit run app.py**
+
 
